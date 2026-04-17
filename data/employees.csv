@@ -1,0 +1,7 @@
+employee_id,name,salary,dept,email,bonus,hire_date
+1,John Smith,50000,HR,john.smith@company.com,5000,2024-01-15
+2,Jane Doe,75000,IT,jane.doe@company.com,7500,2024-02-20
+3,Bob Johnson,120000,Finance,bob.j@company.com,,2024-03-10
+4,Alice Brown,999999,Marketing,alice@company.com,3000,2024-04-05
+5,  Charlie  ,45000,HR,not-an-email,4500,2024-05-12
+6,John Smith,50000,IT,john.smith@company.com,5000,2024-01-15

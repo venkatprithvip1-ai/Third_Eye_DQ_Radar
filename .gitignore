@@ -1,0 +1,25 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Reports output
+reports/*.html
+reports/*.json
+
+# Logs
+logs/
+
+# Mac junk
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Spark temp files
+derby.log
+metastore_db/

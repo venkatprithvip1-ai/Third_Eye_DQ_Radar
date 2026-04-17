@@ -1,0 +1,8 @@
+dataset_name,column_name,check_type,param1,param2,param3,severity,active,description
+employees,employee_id,primary_key,,,,critical,Y,PK no nulls or duplicates
+employees,name,mandatory,,,,high,Y,Name cannot be null
+employees,salary,value_range,10000,500000,,high,Y,Salary must be between 10k and 500k
+employees,dept,allowed_values,,,HR|IT|Finance,medium,Y,Valid departments only
+employees,salary,data_type,integer,,,high,Y,Salary must be integer
+employees,name,whitespace,,,,low,Y,No leading or trailing spaces
+employees,bonus,completeness,90,,,medium,N,INACTIVE rule example

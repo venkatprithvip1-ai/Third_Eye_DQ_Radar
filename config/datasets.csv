@@ -1,0 +1,2 @@
+dataset_name,file_path,format,rules_config
+employees,data/employees.csv,csv,config/rules_employees.csv
