@@ -5,3 +5,6 @@ employee_id,name,salary,dept,email,bonus,hire_date
 4,Alice Brown,999999,Marketing,alice@company.com,3000,2024-04-05
 5,  Charlie  ,45000,HR,not-an-email,4500,2024-05-12
 6,John Smith,50000,IT,john.smith@company.com,5000,2024-01-15
+7,venkat prithvi,-5000,IT,prithvi@company.com,3000,2024-09-23
+8,latha,10000,HR,not-valid,4000,2024-09-29
+7,lakshmi pampana,20000,Finance,lakshmi@company.com,5000,1967-12-22

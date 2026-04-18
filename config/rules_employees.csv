@@ -6,3 +6,5 @@ employees,dept,allowed_values,,,HR|IT|Finance,medium,Y,Valid departments only
 employees,salary,data_type,integer,,,high,Y,Salary must be integer
 employees,name,whitespace,,,,low,Y,No leading or trailing spaces
 employees,bonus,completeness,90,,,medium,N,INACTIVE rule example
+employees,employee_id,uniqueness,,,,critical,Y,employee_id must be unique
+employees,salary,negative_value,,,,high,Y,Salary must not be negative

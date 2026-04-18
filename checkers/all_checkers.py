@@ -726,3 +726,31 @@ class ReferentialIntegrityChecker(BaseChecker):
 
         except Exception as e:
             return self._result("Referential Integrity", "ERROR", 0, str(e))
+
+# ============================================================
+# 20. NEGATIVE VALUE CHECKER
+# Checks: Checks if a numeric column contains negative values
+# example: age cannot be negative, salary cannot be negative
+# ============================================================
+class NegativeValueChecker(BaseChecker):
+    """
+    Simple English:
+        Checks if a numeric column contains negative values
+        Example: age cannot be negative, salary cannot be negative
+    """
+    def run(self) -> CheckResult:
+        try:
+            violations = self.df.filter(
+                (F.col(self.column).isNotNull()) & 
+                (F.col(self.column).cast("float") < 0)
+            ).count()
+
+            if violations == 0:
+                return self._result("Negative Value", "PASS", 0,
+                    f"No negative values found in {self.column}")
+            else:
+                return self._result("Negative Value", "FAIL", violations,
+                    f"{violations} rows in {self.column} contain negative values")
+
+        except Exception as e:
+            return self._result("Negative Value", "ERROR", 0, str(e))

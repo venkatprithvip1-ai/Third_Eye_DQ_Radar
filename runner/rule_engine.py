@@ -24,6 +24,7 @@ from checkers.all_checkers import (
     ConsistencyChecker,
     CrossColumnChecker,
     ReferentialIntegrityChecker,
+    NegativeValueChecker,
 )
 
 
@@ -52,6 +53,7 @@ CHECKER_REGISTRY = {
     "consistency"            : ConsistencyChecker,
     "cross_column"           : CrossColumnChecker,
     "referential_integrity"  : ReferentialIntegrityChecker,
+    "negative_value"         : NegativeValueChecker, 
 }
 
 
